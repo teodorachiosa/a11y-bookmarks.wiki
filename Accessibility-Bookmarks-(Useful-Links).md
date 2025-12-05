@@ -1,5 +1,3 @@
-# A11y Bookmarks
-
 ## WAI Translations
 
 - [WCAG 2 Translations | Web Accessibility Initiative (WAI) | W3C](https://www.w3.org/WAI/standards-guidelines/wcag/translations/#wcag-22)
