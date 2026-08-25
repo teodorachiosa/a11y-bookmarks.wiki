@@ -1,5 +1,4 @@
 ## WAI Translations
-
 - [WCAG 2 Translations | Web Accessibility Initiative (WAI) | W3C](https://www.w3.org/WAI/standards-guidelines/wcag/translations/#wcag-22)
 
 ## Certifications & Quizzes
@@ -51,6 +50,11 @@
 
 ## Single Page Applications (SPAs)
 - [Ensuring Accessibility in Single Page Applications: A Comprehensive Guide](https://afixt.com/ensuring-accessibility-in-single-page-applications-a-comprehensive-guide/)
+- [What we learned from user testing of accessible client-side routing techniques with Fable Tech Labs | Gatsby](https://www.gatsbyjs.com/blog/2019-07-11-user-testing-accessible-client-routing/)
+
+## Patterns and components best practices
+- [Nutrition Cards for Accessible Components A11Y Expectations](https://davatron5000.github.io/a11y-nutrition-cards/)
+- [Patterns | APG | WAI | W3C](https://www.w3.org/WAI/ARIA/apg/patterns/)
 
 ## Fonts / Typefaces
 - [A guide to understanding what makes a typeface accessible](https://scribe.rip/the-readability-group/a-guide-to-understanding-what-makes-a-typeface-accessible-and-how-to-make-informed-decisions-9e5c0b9040a0)
