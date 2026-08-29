@@ -61,8 +61,5 @@
 ## Keyboard shortcuts
 - [Screen Reader Keyboard Shortcuts and Gestures - Deque](https://dequeuniversity.com/screenreaders/)
 
-## Fonts / Typefaces
-- [A guide to understanding what makes a typeface accessible](https://scribe.rip/the-readability-group/a-guide-to-understanding-what-makes-a-typeface-accessible-and-how-to-make-informed-decisions-9e5c0b9040a0)
-
 ## Hiring / Interviews
 - [Accessibility Interview Questions - Scott O'Hara](https://github.com/scottaohara/accessibility_interview_questions)
